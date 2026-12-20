@@ -45,7 +45,7 @@ nav a:not(.btn):hover::after{transform:scaleX(1)}
 .btn.o{background:none;color:var(--ink);border:1px solid var(--line)}
 .sm{padding:8px 16px;font-size:13px}
 .hero{padding:96px 0 72px;position:relative}
-.hero::before{content:"";position:absolute;right:-120px;top:20px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--acc),transparent 68%);opacity:.14;animation:fl 9s ease-in-out infinite alternate;pointer-events:none}
+.hero::before{content:"";position:absolute;right:0;top:20px;max-width:100%;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--acc),transparent 68%);opacity:.14;animation:fl 9s ease-in-out infinite alternate;pointer-events:none}
 @keyframes fl{to{transform:translate(-40px,30px) scale(1.15)}}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 .hero>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
@@ -54,6 +54,7 @@ nav a:not(.btn):hover::after{transform:scaleX(1)}
 .hero p{max-width:540px;color:var(--mute);font-size:18px;margin:22px 0 30px;animation-delay:.26s}
 .hero .bt{animation-delay:.4s}.hero .btn+.btn{margin-left:8px}
 section{padding:64px 0}
+main{overflow-x:clip}
 h2{font-size:clamp(32px,5vw,46px);margin-bottom:28px}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .rv.in{opacity:1;transform:none}
